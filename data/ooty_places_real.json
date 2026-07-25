@@ -1,0 +1,218 @@
+[
+  {
+    "id": "ooty_botanical_garden",
+    "name": "Government Botanical Garden",
+    "description": "A 55-hectare terraced colonial-era garden with a glasshouse and a famous fossilized tree trunk.",
+    "lat": 11.4188751, "lon": 76.7113878,
+    "category_raw": "botanical_garden",
+    "tags": {"relax": 0.55, "culture": 0.25, "adventure": 0.1, "food": 0.05, "nightlife": 0.05},
+    "est_duration_hours": 2.0, "cost_per_person": 30, "rating": 4.3, "source": "google_places"
+  },
+  {
+    "id": "ooty_rose_garden",
+    "name": "Government Rose Garden",
+    "description": "One of India's largest rose collections, terraced across the slopes of Elk Hill.",
+    "lat": 11.4063171, "lon": 76.7089794,
+    "category_raw": "garden",
+    "tags": {"relax": 0.6, "culture": 0.15, "adventure": 0.05, "food": 0.05, "nightlife": 0.15},
+    "est_duration_hours": 1.25, "cost_per_person": 75, "rating": 4.1, "source": "google_places"
+  },
+  {
+    "id": "ooty_italian_garden",
+    "name": "Italian Garden",
+    "description": "A symmetrical European-style flower garden within the botanical garden grounds.",
+    "lat": 11.4199881, "lon": 76.7126017,
+    "category_raw": "garden",
+    "tags": {"relax": 0.65, "culture": 0.2, "adventure": 0.05, "food": 0.05, "nightlife": 0.05},
+    "est_duration_hours": 1.0, "cost_per_person": 20, "rating": 4.4, "source": "google_places"
+  },
+  {
+    "id": "ooty_karnataka_siri_garden",
+    "name": "Karnataka Siri Horticulture Garden",
+    "description": "A large 38-acre garden with tea plantations, a suspension bridge, and buggy tours between sections.",
+    "lat": 11.4009764, "lon": 76.6837905,
+    "category_raw": "botanical_garden",
+    "tags": {"relax": 0.55, "adventure": 0.15, "culture": 0.15, "food": 0.1, "nightlife": 0.05},
+    "est_duration_hours": 2.0, "cost_per_person": 100, "rating": 4.5, "source": "google_places"
+  },
+  {
+    "id": "ooty_pine_forest",
+    "name": "Pine Forest Ooty",
+    "description": "A tall pine-tree forest walk overlooking a small lake, popular for photography.",
+    "lat": 11.4400934, "lon": 76.6596806,
+    "category_raw": "park",
+    "tags": {"relax": 0.55, "adventure": 0.3, "culture": 0.05, "food": 0.05, "nightlife": 0.05},
+    "est_duration_hours": 1.25, "cost_per_person": 30, "rating": 4.4, "source": "google_places"
+  },
+  {
+    "id": "ooty_arboretum",
+    "name": "Arboretum Tree Garden",
+    "description": "A quieter, less-crowded tree garden extension of the Botanical Garden, with a dog park.",
+    "lat": 11.399832, "lon": 76.6936791,
+    "category_raw": "garden",
+    "tags": {"relax": 0.7, "culture": 0.1, "adventure": 0.1, "food": 0.05, "nightlife": 0.05},
+    "est_duration_hours": 1.0, "cost_per_person": 10, "rating": 4.2, "source": "google_places"
+  },
+  {
+    "id": "ooty_doddabetta_peak",
+    "name": "Doddabetta Peak",
+    "description": "The highest peak in the Nilgiri Hills, with a telescope house and panoramic 360-degree views.",
+    "lat": 11.4020202, "lon": 76.7359792,
+    "category_raw": "tourist_attraction",
+    "tags": {"adventure": 0.55, "relax": 0.3, "culture": 0.1, "food": 0.0, "nightlife": 0.05},
+    "est_duration_hours": 1.5, "cost_per_person": 20, "rating": 4.4, "source": "google_places"
+  },
+  {
+    "id": "ooty_needle_rock",
+    "name": "Needle Rock View Point",
+    "description": "A scenic viewpoint on the Ooty-Gudalur road named for a distinctive needle-shaped rock formation.",
+    "lat": 11.4992295, "lon": 76.5208453,
+    "category_raw": "hiking_area",
+    "tags": {"adventure": 0.45, "relax": 0.4, "culture": 0.05, "food": 0.0, "nightlife": 0.1},
+    "est_duration_hours": 1.0, "cost_per_person": 40, "rating": 4.5, "source": "google_places"
+  },
+  {
+    "id": "ooty_lake_viewpoint",
+    "name": "Ooty Lake View Point",
+    "description": "A well-maintained viewpoint overlooking Ooty Lake and the surrounding Nilgiri hills.",
+    "lat": 11.4059244, "lon": 76.6882704,
+    "category_raw": "tourist_attraction",
+    "tags": {"relax": 0.65, "adventure": 0.1, "culture": 0.1, "food": 0.05, "nightlife": 0.1},
+    "est_duration_hours": 0.75, "cost_per_person": 0, "rating": 4.3, "source": "google_places"
+  },
+  {
+    "id": "ooty_city_night_viewpoint",
+    "name": "Ooty City Night View Point",
+    "description": "A hilltop spot for panoramic views of Ooty's city lights after dark, reached by a narrow approach road.",
+    "lat": 11.3973828, "lon": 76.7046762,
+    "category_raw": "tourist_attraction",
+    "tags": {"relax": 0.5, "nightlife": 0.3, "adventure": 0.1, "culture": 0.05, "food": 0.05},
+    "est_duration_hours": 0.75, "cost_per_person": 0, "rating": 4.4, "source": "google_places"
+  },
+  {
+    "id": "ooty_boat_house",
+    "name": "Tamilnadu Tourism Boat House (Ooty Lake)",
+    "description": "The main Ooty Lake boathouse offering pedal, row, and motor boat rides plus a small adventure park.",
+    "lat": 11.406293, "lon": 76.6878653,
+    "category_raw": "tourist_attraction",
+    "tags": {"adventure": 0.4, "relax": 0.4, "food": 0.05, "culture": 0.05, "nightlife": 0.1},
+    "est_duration_hours": 1.5, "cost_per_person": 350, "rating": 4.1, "source": "google_places"
+  },
+  {
+    "id": "ooty_pykara_lake",
+    "name": "Pykara Lake Boat House",
+    "description": "A scenic lake outside town offering speed boats, jet skis, and calmer family boat rides.",
+    "lat": 11.4548254, "lon": 76.5974502,
+    "category_raw": "tourist_attraction",
+    "tags": {"adventure": 0.55, "relax": 0.3, "food": 0.0, "culture": 0.05, "nightlife": 0.1},
+    "est_duration_hours": 1.5, "cost_per_person": 400, "rating": 4.4, "source": "google_places"
+  },
+  {
+    "id": "ooty_government_museum",
+    "name": "Government Museum",
+    "description": "A small colonial-house museum on Nilgiri tribal history, culture, and regional geography.",
+    "lat": 11.4122936, "lon": 76.715355,
+    "category_raw": "museum",
+    "tags": {"culture": 0.85, "relax": 0.1, "food": 0.0, "adventure": 0.0, "nightlife": 0.05},
+    "est_duration_hours": 1.0, "cost_per_person": 10, "rating": 4.2, "source": "google_places"
+  },
+  {
+    "id": "ooty_tea_factory_museum",
+    "name": "The Tea Factory & Tea Museum",
+    "description": "A working tea factory with a museum walk-through of Nilgiri tea processing and a complimentary tasting.",
+    "lat": 11.4118724, "lon": 76.7208363,
+    "category_raw": "tourist_attraction",
+    "tags": {"culture": 0.5, "food": 0.35, "relax": 0.1, "adventure": 0.0, "nightlife": 0.05},
+    "est_duration_hours": 1.0, "cost_per_person": 20, "rating": 4.2, "source": "google_places"
+  },
+  {
+    "id": "ooty_murugan_temple",
+    "name": "Murugan Temple, Elk Hill",
+    "description": "A hillside temple with a 40-foot Lord Murugan statue modeled on Malaysia's Batu Caves, reached by ~100 steps.",
+    "lat": 11.3992565, "lon": 76.7097735,
+    "category_raw": "hindu_temple",
+    "tags": {"culture": 0.75, "relax": 0.2, "adventure": 0.05, "food": 0.0, "nightlife": 0.0},
+    "est_duration_hours": 0.75, "cost_per_person": 0, "rating": 4.7, "source": "google_places"
+  },
+  {
+    "id": "ooty_st_stephens_church",
+    "name": "C.S.I St. Stephen's Church",
+    "description": "A ~196-year-old colonial church with wooden interiors, stained glass, and an old British-era cemetery.",
+    "lat": 11.414673, "lon": 76.7022813,
+    "category_raw": "church",
+    "tags": {"culture": 0.8, "relax": 0.15, "adventure": 0.0, "food": 0.0, "nightlife": 0.05},
+    "est_duration_hours": 0.75, "cost_per_person": 0, "rating": 4.5, "source": "google_places"
+  },
+  {
+    "id": "ooty_wax_world",
+    "name": "Wax World",
+    "description": "A compact wax-statue museum of historical and cultural figures, with a mirror maze.",
+    "lat": 11.4171875, "lon": 76.7156875,
+    "category_raw": "museum",
+    "tags": {"culture": 0.55, "relax": 0.1, "food": 0.05, "adventure": 0.1, "nightlife": 0.2},
+    "est_duration_hours": 0.75, "cost_per_person": 200, "rating": 3.4, "source": "google_places"
+  },
+  {
+    "id": "ooty_sugar_dribble_cafe",
+    "name": "Sugar Dribble Cafe",
+    "description": "A small, French-inspired cafe known for pasta, pizza, and specialty drinks.",
+    "lat": 11.4126877, "lon": 76.7088372,
+    "category_raw": "cafe",
+    "tags": {"food": 0.75, "relax": 0.15, "culture": 0.05, "adventure": 0.0, "nightlife": 0.05},
+    "est_duration_hours": 1.0, "cost_per_person": 500, "rating": 4.7, "source": "google_places"
+  },
+  {
+    "id": "ooty_periodic_table",
+    "name": "The Periodic Table",
+    "description": "A fine-dining restaurant with an eclectic, chemistry-themed menu of small plates and desserts.",
+    "lat": 11.4128774, "lon": 76.7021427,
+    "category_raw": "fine_dining_restaurant",
+    "tags": {"food": 0.8, "nightlife": 0.1, "relax": 0.05, "culture": 0.03, "adventure": 0.02},
+    "est_duration_hours": 1.25, "cost_per_person": 900, "rating": 4.5, "source": "google_places"
+  },
+  {
+    "id": "ooty_earls_secret",
+    "name": "Earl's Secret",
+    "description": "An upscale multi-cuisine restaurant on a scenic property, known for pasta and dessert brownies.",
+    "lat": 11.4199915, "lon": 76.698284,
+    "category_raw": "restaurant",
+    "tags": {"food": 0.75, "relax": 0.15, "nightlife": 0.05, "culture": 0.03, "adventure": 0.02},
+    "est_duration_hours": 1.25, "cost_per_person": 1200, "rating": 4.4, "source": "google_places"
+  },
+  {
+    "id": "ooty_le_cafe",
+    "name": "Le Cafe",
+    "description": "A European-style outdoor cafe known for pastries, banana bread, and coffee.",
+    "lat": 11.4128873, "lon": 76.7023385,
+    "category_raw": "cafe",
+    "tags": {"food": 0.75, "relax": 0.15, "culture": 0.03, "adventure": 0.0, "nightlife": 0.07},
+    "est_duration_hours": 1.0, "cost_per_person": 600, "rating": 4.5, "source": "google_places"
+  },
+  {
+    "id": "ooty_blooming_garden_cafe",
+    "name": "Blooming Garden Cafe",
+    "description": "A pet-friendly garden cafe inside a colonial bungalow, serving continental and Asian dishes.",
+    "lat": 11.4045767, "lon": 76.7146392,
+    "category_raw": "cafe",
+    "tags": {"food": 0.65, "relax": 0.25, "nightlife": 0.05, "culture": 0.03, "adventure": 0.02},
+    "est_duration_hours": 1.25, "cost_per_person": 700, "rating": 4.6, "source": "google_places"
+  },
+  {
+    "id": "ooty_angaara_restaurant",
+    "name": "Angaara Restaurant Ooty",
+    "description": "A Victorian-themed multi-cuisine restaurant popular for North Indian kebabs and biryani.",
+    "lat": 11.4078763, "lon": 76.7067071,
+    "category_raw": "restaurant",
+    "tags": {"food": 0.8, "culture": 0.1, "relax": 0.05, "adventure": 0.0, "nightlife": 0.05},
+    "est_duration_hours": 1.0, "cost_per_person": 600, "rating": 4.3, "source": "google_places"
+  },
+  {
+    "id": "ooty_virgin_earth",
+    "name": "Virgin Earth",
+    "description": "A bird park where visitors can walk among and interact with exotic birds up close.",
+    "lat": 11.401659, "lon": 76.6850662,
+    "category_raw": "tourist_attraction",
+    "tags": {"relax": 0.5, "adventure": 0.35, "culture": 0.05, "food": 0.0, "nightlife": 0.1},
+    "est_duration_hours": 1.0, "cost_per_person": 200, "rating": 4.6, "source": "google_places"
+  }
+]
